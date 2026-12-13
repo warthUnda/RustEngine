@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "compact-reader": {
+      "command": "python",
+      "args": [
+        "-u",
+        "C:/Users/Startklar/NewRustProject/RustProject/.agent/plugins/compact-reader/scripts/compact_reader_mcp.py",
+        "C:/Users/Startklar/NewRustProject/RustProject"
+      ]
+    }
+  }
+}

@@ -12,3 +12,8 @@ profile.svg
 
 # Time trace
 trace.json
+
+
+# Added by cargo
+
+/target
